@@ -1,0 +1,13 @@
+interface LoadingStateProps {
+  message?: string;
+}
+
+export function LoadingState({ message = 'Loading data...' }: LoadingStateProps) {
+  return (
+    <div className="loading-state">
+      <div className="spinner"></div>
+      <p>{message}</p>
+    </div>
+  );
+}
+
